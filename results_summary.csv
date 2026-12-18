@@ -1,0 +1,9 @@
+Model,Accuracy,Precision,Recall,F1-Score,CV F1 Mean,CV F1 Std,ROC-AUC
+Naive Bayes (Multinomial),60.77,86.21,20.33,32.89,26.16,6.47,82.17
+Naive Bayes (Complement),64.23,85.71,29.27,43.64,30.21,6.46,82.17
+Logistic Regression,75.38,75.21,71.54,73.33,65.03,3.83,85.41
+Linear SVM,76.92,76.03,74.8,75.41,70.53,2.69,86.94
+SGD Classifier,75.38,72.87,76.42,74.6,69.84,3.12,N/A
+Decision Tree,65.0,66.0,53.66,59.19,62.77,1.14,64.13
+Random Forest,72.31,72.57,66.67,69.49,66.78,4.85,83.99
+K-Nearest Neighbors,65.0,63.11,62.6,62.86,62.01,3.67,73.88
